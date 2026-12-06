@@ -13,3 +13,10 @@ print("Total storage (MB):", total_mb)
 print("Approx. total storage (GB):", total_gb)
 print("Ideal transfer time (seconds):", transfer_seconds)
 print("Ideal transfer time (minutes):", transfer_minutes)
+
+total_storage_mb = file_count * average_size_mb
+
+total_storage_gb = total_storage_mb / 1024
+
+print("Total storage in MB:", total_storage_mb)
+print("Total storage in GB:", total_storage_gb)
